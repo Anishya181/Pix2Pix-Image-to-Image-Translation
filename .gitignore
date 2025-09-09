@@ -1,0 +1,24 @@
+# Python environment & caches
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Logs and model checkpoints (do not track large binary files)
+logs/
+training_checkpoints/
+checkpoints/
+*.ckpt
+*.h5
+*.pth
+*.pt
+
+# OS / Editor
+.DS_Store
+.vscode/
+
+# Secrets
+.env
